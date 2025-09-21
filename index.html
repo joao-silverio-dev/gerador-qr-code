@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main>
+        <div>
+            <section class="gerador">
+                <div class="titulo">
+                    <h1>Gerador de QR Code</h1>
+                </div>
+                <div class="actions">
+                    <input type="text" id="conteudo" placeholder="Insira um link ou texto para gerar o QR Code">
+                    <button id="gerarQrCode">Gerar QR Code</button>
+                </div>
+            </section>
+            <section class="resultado">
+                <div class="imagem">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=Example">
+                </div>
+            </section>
+        </div>
+        
+    </main>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>
